@@ -1,0 +1,7 @@
+# Limit commits to the runnable synthetic example and its documentation.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/synthetic_data.py
+!/DataProcessing_v3_IR.ipynb
