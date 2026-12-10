@@ -1,6 +1,8 @@
-# Wearable Oxygen Consumption (VO2) Monitoring based on Multispectral Optical Sensing
+# Resformer
 
-This repository demonstrates a multispectral optical pipeline for estimating relative oxygen consumption. The demonstration runs the preprocessing, fits an SVR baseline, and trains a residual Transformer that uses overlapping time windows to adjust the baseline estimates. Evaluation holds out one synthetic subject at a time.
+Wearable Oxygen Consumption (VO2) Monitoring based on Multispectral Optical Sensing
+
+This repository demonstrates Resformer for estimating relative oxygen consumption from multispectral optical signals. Resformer combines an SVR baseline with residual Transformer correction over overlapping time windows. The demo preprocesses the signals and evaluates the models by holding out one synthetic subject at a time.
 
 ## Run the notebook
 
