@@ -1,8 +1,6 @@
-# Resformer
+# Wearable Oxygen Consumption (VO2) Monitoring based on Multispectral Optical Sensing
 
-Wearable Oxygen Consumption (VO2) Monitoring based on Multispectral Optical Sensing
-
-This repository demonstrates Resformer for estimating relative oxygen consumption from multispectral optical signals. Resformer combines an SVR baseline with residual Transformer correction over overlapping time windows. The demo preprocesses the signals and evaluates the models by holding out one synthetic subject at a time.
+This repository demonstrates wearable oxygen consumption estimation from multispectral optical signals. The demo preprocesses the signals, fits an SVR baseline, and uses the Resformer module to refine the estimates over overlapping time windows. Each evaluation fold holds out one synthetic subject.
 
 ## Run the notebook
 
@@ -14,7 +12,7 @@ python -m pip install -r requirements.txt
 
 [Open the notebook](DataProcessing_v3_IR.ipynb)
 
-Each run generates eight synthetic visits for four fictitious subjects and creates a new directory under `runs/`. The notebook produces per-visit predictions for both models and a summary of MAE, MSE, and R². To keep the example practical on a CPU, it runs one baseline and trains the residual model for two epochs per fold.
+Each run generates eight synthetic visits for four fictitious subjects and creates a new directory under `runs/`. The notebook produces per-visit predictions for both models and a summary of MAE, MSE, and R². To keep the example practical on a CPU, it runs one baseline and trains Resformer for two epochs per fold.
 
 ## Scope
 
