@@ -1,4 +1,6 @@
-# Wearable Oxygen Consumption (VO2) Monitoring based on Multispectral Optical Sensing
+# VO2ptic
+
+Wearable Oxygen Consumption (VO2) Monitoring based on Multispectral Optical Sensing
 
 This repository demonstrates wearable oxygen consumption estimation from multispectral optical signals. The demo preprocesses the signals, fits an SVR baseline, and uses the Resformer module to refine the estimates over overlapping time windows. Each evaluation fold holds out one synthetic subject.
 
